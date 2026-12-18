@@ -9,3 +9,6 @@ Folder VIIRS_AF_measurements_and_preprocessing contains all preprocessing codes 
 Folder results_analysis contains the codes and data pertaining to evaluation of the performance of the cWGAN method and comparisons made to the SVM method and to the groud-truth IR fire perimeter measurements. The code for producing result figures is also included. 
 
 Additional information on the contents of each folders is provided in the README files contained within the pertinent folder. 
+
+<img width="570" height="442" alt="Untitled presentation" src="https://github.com/user-attachments/assets/1b2544c7-b102-476c-8f5d-e2d53e09d00c" />
+
