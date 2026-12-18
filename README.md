@@ -6,9 +6,9 @@ Folder cWGAN_codes contains all of the codes pertaining to the conditional Wasse
 
 Folder VIIRS_AF_measurements_and_preprocessing contains all preprocessing codes and data pertaining to the VIIRS AF measurements that have been used to evaluate the proposed method. 
 
-Folder results_analysis contains the codes and data pertaining to evaluation of the performance of the cWGAN method and comparisons made to the SVM method and to the groud-truth IR fire perimeter measurements. The code for producing result figures is also included. 
+Folder results_analysis contains the codes and data pertaining to evaluation of the performance of the cWGAN method and comparisons made to the SVM method and to the ground-truth IR fire perimeter measurements. The code for producing result figures is also included. 
 
-Additional information on the contents of each folders is provided in the README files contained within the pertinent folder. 
+Additional information on the contents of each folder is provided in the README files contained within the pertinent folder. 
 
 <img width="570" height="442" alt="Untitled presentation" src="https://github.com/user-attachments/assets/1b2544c7-b102-476c-8f5d-e2d53e09d00c" />
 
